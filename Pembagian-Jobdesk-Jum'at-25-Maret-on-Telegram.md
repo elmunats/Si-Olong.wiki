@@ -8,7 +8,7 @@ online :
 - Perdi
 
 Yang sudah dikerjakan
-- ERD (M Furqon)
+- Flowchart Aplikasi (M Furqon)
 - Desain Halaman utama (M Natsir)
 - Logo (M. Fakhri)
 - Login (irfan)

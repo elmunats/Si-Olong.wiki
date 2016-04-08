@@ -12,7 +12,7 @@ Natsir:
 
 Furqon:
 
-1. Design Carosel sesuai ukuran
+1. Design Carosel sesuai ukuran (1920x500)
 
 2. Design favicon.ico
 
@@ -20,7 +20,7 @@ Fakhri:
 
 1. Design background login 
 
-2. gambar product sesuai ukuran
+2. gambar product sesuai ukuran (40x40) (100x125) (400x200)
 
 Perdi:
 

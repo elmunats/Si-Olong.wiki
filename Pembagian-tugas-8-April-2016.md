@@ -1,19 +1,21 @@
-list tugas: 
-Irfan: 
-Form peminjaman, crud peminjaman
+list tugas:
 
-Natsir: 
-Cooding Front End Peminjaman
+Irfan:
+1. Form peminjaman
+2. crud peminjaman
 
-Furqon: 
-Design Carosel sesuai ukuran
-Design favicon.ico
+Natsir:
+1. Cooding Front End Peminjaman
 
-Fakhri: 
-Design background login 
-gambar product sesuai ukuran
+Furqon:
+1. Design Carosel sesuai ukuran
+2. Design favicon.ico
+
+Fakhri:
+1. Design background login 
+2. gambar product sesuai ukuran
 
 Perdi:
-halaman Temp of service
-halaman police
-halaman depan
+1. halaman Temp of service
+2. halaman police
+3. halaman depan
